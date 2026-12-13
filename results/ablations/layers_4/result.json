@@ -1,0 +1,26 @@
+{
+  "params": 1847424,
+  "best_iter": 4500,
+  "val_loss": 0.8989969851580814,
+  "val_ppl": 2.4571373295457293,
+  "test_loss": 0.7257417213979483,
+  "test_ppl": 2.066263123301349,
+  "train_time_s": 445.5,
+  "cfg": {
+    "n_layer": 4,
+    "n_head": 6,
+    "n_embd": 192,
+    "block_size": 256,
+    "dropout": 0.1,
+    "batch_size": 64,
+    "max_iters": 5000,
+    "lr": 0.001,
+    "min_lr": 0.0001,
+    "warmup_iters": 100,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0,
+    "eval_interval": 250,
+    "eval_iters": 50,
+    "seed": 1337
+  }
+}
