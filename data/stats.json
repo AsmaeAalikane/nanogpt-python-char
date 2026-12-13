@@ -1,0 +1,16 @@
+{
+ "vocab_size": 96,
+ "seed": 1337,
+ "train": {
+  "files": 233,
+  "chars": 3805930
+ },
+ "val": {
+  "files": 29,
+  "chars": 474483
+ },
+ "test": {
+  "files": 30,
+  "chars": 438161
+ }
+}
