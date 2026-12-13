@@ -1,0 +1,49 @@
+============================================================
+PROMPT: 'def '
+============================================================
+def __extra_name__(self):
+       if isinstance(other, dependding):
+          return self._depending_map(other)
+   def __extra_name__(self, pop):
+       return self._depending_map(pop)
+
+    def __repr__(self):
+        for file in prompt:
+             return self._pop(pop)
+        elif toks[-1] == '\n':
+             if file is not None:
+                  file = self._ready__
+           _return False
+
+  
+
+============================================================
+PROMPT: 'import os\n\n'
+============================================================
+import os
+
+               # the parsion was that warning to this is set.
+              self._cont_handler.clear()
+              self._debug("%s", self._fp.readline())
+              task.clear()
+             self._cont_handler.flush()
+              self._debug(", self._debug)
+           self._debug(" + self._debug)
+
+    def _cont_handler(self, context):
+        return self._debug(context)
+
+
+    def _debug(sel
+
+============================================================
+PROMPT: 'class '
+============================================================
+class aliases or extensions, or any sequence
+                           if not extension == extensions:
+                               if extensions.issubclass(node.data, extension):
+                               owner = extensions.locked()
+                   else:
+                          local_addr_info = extensions[0].encode(extensions.ascii())
+                       else:
+                         
